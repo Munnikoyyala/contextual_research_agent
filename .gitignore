@@ -1,0 +1,11 @@
+# Ignore virtual environment and cache files
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Streamlit secrets
+.streamlit/secrets.toml
+
+# Ignore local environment files and system files
+.env
+.DS_Store
