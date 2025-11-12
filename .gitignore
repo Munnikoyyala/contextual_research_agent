@@ -1,4 +1,9 @@
-# requirements.txt
-streamlit
-openai
-pydantic
+# Ignore virtual environment
+venv/
+
+# Ignore Streamlit secrets
+.streamlit/secrets.toml
+
+# Python cache files
+__pycache__/
+*.pyc
