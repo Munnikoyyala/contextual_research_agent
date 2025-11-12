@@ -43,7 +43,7 @@ def initialize_agent_state():
         st.session_state.show_quests = False
 
     if 'api_key' not in st.session_state:
-        st.session_state.api_key = st.secrets.get("OPENAI_API_KEY") # <- your secrets key
+        st.session_state.api_key = st.secrets.get("openai_api_key") # <- your secrets key
 
 def update_xp(role: str, change: int) -> str:
     xp_data = st.session_state.xp[role]
